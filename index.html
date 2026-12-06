@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Excellence Public School</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #17243b;
+  background: #ffffff;
+}
+
+header {
+  background: #0b1f3a;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #e5bd62;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(120deg, #0b1f3a, #244d78);
+  color: white;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #e5bd62;
+  color: #0b1f3a;
+  padding: 13px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+section h2 {
+  color: #0b1f3a;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.about p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.stats {
+  background: #f4f6fa;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.stat {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 3px 12px #ddd;
+}
+
+.stat h3 {
+  color: #bd963d;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card {
+  width: 260px;
+  padding: 30px 20px;
+  border-radius: 10px;
+  background: #f4f6fa;
+  box-shadow: 0 3px 10px #ddd;
+}
+
+.card h3 {
+  color: #0b1f3a;
+  margin-bottom: 15px;
+}
+
+.card p {
+  line-height: 1.7;
+}
+
+.principal {
+  background: #f4f6fa;
+}
+
+.admission {
+  background: #0b1f3a;
+  color: white;
+}
+
+.admission h2 {
+  color: #e5bd62;
+}
+
+.contact p {
+  margin: 12px;
+  font-size: 17px;
+}
+
+footer {
+  background: #071426;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  line-height: 1.8;
+}
+
+@media(max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 15px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 7px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🎓 Excellence Public School</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#academics">Academics</a>
+    <a href="#principal">Principal</a>
+    <a href="#admission">Admission</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Welcome to Excellence Public School</h1>
+  <p>Empowering Students. Building Future Leaders.</p>
+  <a href="#admission" class="btn">Admission Enquiry</a>
+</div>
+
+<section class="about" id="about">
+  <h2>About Our School</h2>
+  <p>
+    Excellence Public School is dedicated to providing quality education
+    in a disciplined, safe and inspiring environment.
+    Our mission is to develop confident, responsible and knowledgeable
+    students through academic excellence, creativity and moral values.
+  </p>
+</section>
+
+<section class="stats">
+  <div class="stat">
+    <h3>500+</h3>
+    <p>Students</p>
+  </div>
+  <div class="stat">
+    <h3>30+</h3>
+    <p>Qualified Teachers</p>
+  </div>
+  <div class="stat">
+    <h3>15+</h3>
+    <p>Years of Excellence</p>
+  </div>
+</section>
+
+<section id="academics">
+  <h2>Our Academics</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Primary Education</h3>
+      <p>Strong foundation through interactive and joyful learning.</p>
+    </div>
+    <div class="card">
+      <h3>Middle School</h3>
+      <p>Developing knowledge, creativity and critical thinking.</p>
+    </div>
+    <div class="card">
+      <h3>Senior Education</h3>
+      <p>Preparing students for higher studies and future careers.</p>
+    </div>
+  </div>
+</section>
+
+<section class="principal" id="principal">
+  <h2>Message from the Principal</h2>
+  <p>
+    "Education is the foundation of a successful life.
+    We strive to inspire every student to achieve their full potential."
+  </p>
+  <br>
+  <h3>Principal</h3>
+  <p>Excellence Public School</p>
+</section>
+
+<section>
+  <h2>Our Facilities</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>📚 Library</h3>
+      <p>A rich collection of books and learning resources.</p>
+    </div>
+    <div class="card">
+      <h3>💻 Computer Lab</h3>
+      <p>Modern digital learning and computer education.</p>
+    </div>
+    <div class="card">
+      <h3>⚽ Sports</h3>
+      <p>Physical fitness, teamwork and outdoor activities.</p>
+    </div>
+    <div class="card">
+      <h3>🔬 Science Lab</h3>
+      <p>Practical experiments and scientific exploration.</p>
+    </div>
+  </div>
+</section>
+
+<section class="admission" id="admission">
+  <h2>Admissions Open</h2>
+  <p>Give your child the gift of quality education.</p>
+  <br>
+  <a href="#contact" class="btn">Contact for Admission</a>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>📍 Address: Your School Address, Uttar Pradesh, India</p>
+  <p>📞 Phone: +91-XXXXXXXXXX</p>
+  <p>✉️ Email: school@example.com</p>
+  <p>🕒 School Hours: Monday - Saturday</p>
+</section>
+
+<footer>
+  <p>Excellence Public School</p>
+  <p>Learning Today, Leading Tomorrow</p>
+  <p>© 2026 Excellence Public School. All Rights Reserved.</p>
+</footer>
+
+</body>
+  </html>
+    
